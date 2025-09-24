@@ -1,0 +1,18 @@
+{
+  "designs": [
+    {"id":1, "title":"Modern Living Room", "category":"Living Room", "style":"Contemporary", "price":1200, "image":"https://via.placeholder.com/400x250?text=Living+1"},
+    {"id":2, "title":"Cozy Bedroom", "category":"Bedroom", "style":"Elegant", "price":900, "image":"https://via.placeholder.com/400x250?text=Bedroom+1"},
+    {"id":3, "title":"Minimal Kitchen", "category":"Kitchen", "style":"Contemporary", "price":1500, "image":"https://via.placeholder.com/400x250?text=Kitchen+1"},
+    {"id":4, "title":"Scandinavian Living", "category":"Living Room", "style":"Scandi", "price":1300, "image":"https://via.placeholder.com/400x250?text=Living+2"},
+    {"id":5, "title":"Luxury Bathroom", "category":"Bathroom", "style":"Luxury", "price":2000, "image":"https://via.placeholder.com/400x250?text=Bath+1"}
+  ],
+  "products": [
+    {"id":101,"name":"Comfort Sofa","category":"Furniture","subcategory":"Sofas","price":499,"rating":4.5,"image":"https://via.placeholder.com/300x200?text=Sofa"},
+    {"id":102,"name":"Dining Table","category":"Furniture","subcategory":"Tables","price":299,"rating":4.2,"image":"https://via.placeholder.com/300x200?text=Table"},
+    {"id":103,"name":"Floor Lamp","category":"Lighting","subcategory":"Floor Lamps","price":79,"rating":4.0,"image":"https://via.placeholder.com/300x200?text=Lamp"}
+  ],
+  "designers": [
+    {"id":201,"name":"Ayesha Khan","experience":"8 years","rate":"$40/hr","image":"https://via.placeholder.com/150?text=Ayesha","bio":"Specializes in minimal contemporary spaces."},
+    {"id":202,"name":"Omar Ali","experience":"12 years","rate":"$65/hr","image":"https://via.placeholder.com/150?text=Omar","bio":"Focus on luxury and detailed finishes."}
+  ]
+}
